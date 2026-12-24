@@ -15,7 +15,7 @@ DEPENDS += "media-headers"
 
 SRCPROJECT = "git://git.codelinaro.org/clo/le/platform/vendor/qcom-opensource/gst-plugins-qti-oss.git;protocol=https"
 SRCBRANCH  = "imsdk.lnx.2.0.0.r2-rel"
-SRCREV     = "7afe3eeb1552b3892fb763d3026aa98a4b908826"
+SRCREV     = "e51b1976bcf2bdeb677dc6a5bee664423852650c"
 
 SRC_URI = "${SRCPROJECT};branch=${SRCBRANCH};subpath=gst-plugin-drmdecryptor"
 S = "${WORKDIR}/gst-plugin-drmdecryptor"
